@@ -106,7 +106,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "4c56e49358ef52297d53f64f913c51de312812b95e4af401a083241067fd34b7"
+hash = "3a589155e680d332bf0100ddc69292dbd30fa440275ae2af568ac068b70384fb"
 metafile = true
 
 [[files]]
@@ -276,7 +276,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "5611391de3dba065521bcf1bb6ca962d5bbcf216d9da6f4ba79a96550b83aa79"
+hash = "46c7280ebaaf34594bb61976a0b50869758fb2c0ee7462ca8ae63f59c0b77a1d"
 metafile = true
 
 [[files]]
