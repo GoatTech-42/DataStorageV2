@@ -201,7 +201,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "b693ddd063fd3a01c6d5a6697ab2b8016961ad70fb63a0d68fb94200fbd57dda"
+hash = "b910db28cc822f1881603c2c6677d02a878e403cc9c79d3f0f247ec615bd4be3"
 metafile = true
 
 [[files]]
@@ -236,7 +236,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "9211c26577235c076e8b14203408ca980010d504f5f829aed52ede4ce81357ca"
+hash = "b42cca7fd4741003fa948fa53d33883299c33417b5c667316c394dc8a9604b00"
 metafile = true
 
 [[files]]

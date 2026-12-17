@@ -161,7 +161,7 @@ metafile = true
 
 [[files]]
 file = "mods/itemphysicliteconfig.pw.toml"
-hash = "ac1a9646aeca314481e1c08ffffd8b0cc1775a981f0839cb55a24a3b87859c79"
+hash = "6e3fe37c80b6bf95e728ab76d24c0a390d6ea651b3a3a22d655dceda6004754c"
 metafile = true
 
 [[files]]
@@ -251,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "ed42a61d58c88ae869d5019859d1bd04f025298469abe9b578d43b76b6e8cd6f"
+hash = "d7528c555484faab4d9eea90183304e1f8d54a1f2b732947972f04a2062632fe"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "2226ce0162424c84524036da4aa2521d200f2a7a441a3066a06c756fd4b221ce"
+hash = "7e3144067d59d4a86cb64e0c106aeec574454814e055a04401336bb0f78e3920"
 metafile = true
 
 [[files]]
