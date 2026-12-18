@@ -171,7 +171,7 @@ metafile = true
 
 [[files]]
 file = "mods/overflowparticles.pw.toml"
-hash = "bff7ffe2b369cec85fa55bc8b59add8450244fabc559c5aac886086a8911a01d"
+hash = "79613fa399b1076b28db4bee65fedd1b061003f6cbcce4e3b228fa48c1eeab8c"
 metafile = true
 
 [[files]]
@@ -201,7 +201,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "b910db28cc822f1881603c2c6677d02a878e403cc9c79d3f0f247ec615bd4be3"
+hash = "d4a63d3905fe5ced3333d5d018bfee61ac3929843279607e4ef4fa53bf2b253e"
 metafile = true
 
 [[files]]

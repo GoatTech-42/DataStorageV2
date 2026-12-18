@@ -26,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-block-highlight.pw.toml"
-hash = "9942e225ab5dee5a88522633ed40c28a85891d2ceb13e9b94168ad049052d65d"
+hash = "728f9040b7a42a3a99b4895268423bc3e04b7b02379eab99135dce0b0ad36b9e"
 metafile = true
 
 [[files]]
@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "b910db28cc822f1881603c2c6677d02a878e403cc9c79d3f0f247ec615bd4be3"
+hash = "d4a63d3905fe5ced3333d5d018bfee61ac3929843279607e4ef4fa53bf2b253e"
 metafile = true
 
 [[files]]
