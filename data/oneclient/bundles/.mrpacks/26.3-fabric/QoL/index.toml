@@ -126,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f67b08c1c38300e7eb1964ef11874977910f44e1bb7c871ca76d9640d4abaa09"
+hash = "a564af7e56b28a84370bc9dead80a92078abdbc3cc1a7a7d7f4faf9c4b096a57"
 metafile = true
 
 [[files]]
@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/favorita.pw.toml"
-hash = "de8d3dca016eae90fa55cfb180bbf5e26144ab5db13d96f98dc60b94b71857c5"
+hash = "4961a4849261089e034816cd854b2799dcf5de0136cf916354ef16307541fac0"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "b89d6ca9740f0a6ef4d312c19310b6f101d5492783904ef62762249aff9ddac6"
+hash = "290330d39fc4d80e8be9579185b8555c6b78d85d5d54f156eb368917fe234976"
 metafile = true
 
 [[files]]

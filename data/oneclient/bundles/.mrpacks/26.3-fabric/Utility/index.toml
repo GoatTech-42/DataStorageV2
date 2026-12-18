@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "05563b313ea765ee5196e3bcf530371a217090777da13ba081a4f349fcb4a9b4"
+hash = "08451a809d812f9c0add3a99cb1aa1f3852c06cf100ef4a1d90c302d145d8dfc"
 metafile = true
 
 [[files]]
@@ -66,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f67b08c1c38300e7eb1964ef11874977910f44e1bb7c871ca76d9640d4abaa09"
+hash = "a564af7e56b28a84370bc9dead80a92078abdbc3cc1a7a7d7f4faf9c4b096a57"
 metafile = true
 
 [[files]]
