@@ -216,7 +216,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "c19217c54951d27be488814122ec6c60f0f36c639468a74b1f138c6a0658da4f"
+hash = "e8c1536e5ab487b904e22be343b4fd15b91ee965e2e834c40d02c9d3f7e7e8d2"
 metafile = true
 
 [[files]]
@@ -226,7 +226,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyweather.pw.toml"
-hash = "35b2cd557994eefad680ab012c5db031a48d1f6c0ddf61009a28c4944535ff49"
+hash = "4f5eef476f79059d95dc940297c6f66ead8566c6017ed40146f65bc12d783655"
 metafile = true
 
 [[files]]
@@ -286,7 +286,7 @@ metafile = true
 
 [[files]]
 file = "mods/smooth-skies.pw.toml"
-hash = "d799727cd6b5e35bd54e67c1da5ebbdbcbd3612bd03e60312d4351eeee73519a"
+hash = "57e6e6353a3f5bbaf088dcecfabfd14fa37f9eaf646f57ca62987cf3038ce625"
 metafile = true
 
 [[files]]

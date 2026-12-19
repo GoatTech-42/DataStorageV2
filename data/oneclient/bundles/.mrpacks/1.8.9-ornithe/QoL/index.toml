@@ -26,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/blur.pw.toml"
-hash = "5662b7a258bca146c747e10a3186d5d01a7ec73601505396e274ef84faaaef2d"
+hash = "e3899c2ddcbfc0a840fc308b184fcf06cab9e177eb0b324ff5fa97cbca73503a"
 metafile = true
 
 [[files]]
@@ -201,7 +201,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "d4a63d3905fe5ced3333d5d018bfee61ac3929843279607e4ef4fa53bf2b253e"
+hash = "e058b22a7c99963835e3db4a60c7489f08c531da66ab9e3add2eab82bb55099d"
 metafile = true
 
 [[files]]
@@ -211,12 +211,12 @@ metafile = true
 
 [[files]]
 file = "mods/polyweather.pw.toml"
-hash = "613bef447727fc133822a0fbc9056f008a3d882a285342a4e687769ea8d2b9d2"
+hash = "34ab85deaa5f55daf146a7f53317cb0e99dd3301c5a1156a1dda6a216b29ece6"
 metafile = true
 
 [[files]]
 file = "mods/polyzoom.pw.toml"
-hash = "8fe68b39ffeec3d631411e82557cbb99397ba81b10b53ecde94dd32212276770"
+hash = "af2282bbc449c1b61c3ba0c3e7e80263e06b7f870f4477de6b4bfa3c6582618b"
 metafile = true
 
 [[files]]
@@ -271,7 +271,7 @@ metafile = true
 
 [[files]]
 file = "mods/tooltip-scroll.pw.toml"
-hash = "8628a841c71c71353886d6dc87e68f22de522a8492c48aeadc8b5dc845d889be"
+hash = "a56f5b0abba3de40f0571c527092debf135bb95c441a9e61edd1aecddaaf5156"
 metafile = true
 
 [[files]]

@@ -251,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "9243a7334281828606a9d2e2f0a0623a9a9ed549817557abbd332ad07b391d98"
+hash = "ba34b6f9e30b3ea0068fb5d33b2f36ee10b6a46926f6b678aa2d737f8322a236"
 metafile = true
 
 [[files]]
@@ -266,7 +266,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyweather.pw.toml"
-hash = "a7b7cd1c2f194f84ef0baf85cf590a417ce3d599a9a9d533c71a83e42f845882"
+hash = "39675ae67603a420ce35790e1694be64ef0e2a91c873ac12cfbc045531da353a"
 metafile = true
 
 [[files]]
