@@ -111,7 +111,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "f859bed344bba273087fe8b01cc451c571fa7e29a776874c6f59cebb9e0980ed"
+hash = "4ed5858ff4f52497a690c182545f73149c0471259c55563d22d8c44352286248"
 metafile = true
 
 [[files]]
@@ -201,7 +201,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "efa9ebb58033eada60c3c8b341dc8e953c8754d47964095ae7def25b77138393"
+hash = "9493a0204c8fcefdb9705fb56068f785a9dd670c1b6b722670f65ca2aed0e136"
 metafile = true
 
 [[files]]

@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "8a7a3db2d2c95e72fe684e1140dce03330c522ec1a9e1418696db4248b2408a0"
+hash = "163ef82a96d21a725ea3b9e8b65af750fa1ac8f4fd73009a8206c9c8ee16accb"
 metafile = true
 
 [[files]]
@@ -216,7 +216,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "916e6830d79bc768e7691406170d58973841efbe2684be6a85d65c9fccdf0e0b"
+hash = "97fd42bce9681c84e38fa40e60a9b87a32a1dcab367002104da0d876574fb642"
 metafile = true
 
 [[files]]
@@ -226,7 +226,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "70bafa8374bc17624d9d60ea2088ee04d6785de3ec80f4892531880050aef41d"
+hash = "c5e1a0e91cf21df246ffccba94d058d39c2a9bd7413b4dac6dbfa92347ba2dfc"
 metafile = true
 
 [[files]]
