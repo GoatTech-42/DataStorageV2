@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "f47174801ef019ca0f4929ec29501ed16a9ada2ff9de429c210089bae63f02ee"
+hash = "9c91418a0bfdc8a650cb39707a3ae90dc1d74aef992e52bc4246e908bf159ae2"
 metafile = true
 
 [[files]]
