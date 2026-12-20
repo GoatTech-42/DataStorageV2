@@ -86,12 +86,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "7774bc114e9bbc4c41e12f55cdf629f6c4580ed1378d0d4d42d56cea04c56bf5"
+hash = "60dd511f994975d42b44e5697c397c13836968bd4242a3bf34297e4faabd64b2"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "e30f7e993919f641b668b3aee414bb92d9a4aa6986d2199d561453220c53a480"
+hash = "06fc27f17830ed8449ce62b784150480da1674ad9ca47c520d67cc2d0106c1ac"
 metafile = true
 
 [[files]]
