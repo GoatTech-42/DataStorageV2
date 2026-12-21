@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "e6e58270f07edd1b57ad7ae3561fb2e66069c18e45bae87f9d5d91a362e89ada"
+hash = "983f8928f97d220e12e1526a9d302063ebd414147d50a269e93323b2891ef5dd"
 metafile = true
 
 [[files]]

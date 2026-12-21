@@ -41,7 +41,7 @@ metafile = true
 
 [[files]]
 file = "mods/betternightvision.pw.toml"
-hash = "4600a9760cdc93981ea338fcbb4b49cd9c6130d6e0d1d96ccfd4d8e087805622"
+hash = "5c8b9445ab5b3a1639aeebb7a75bb110f39c73da8f160519955c094c14858b81"
 metafile = true
 
 [[files]]
@@ -126,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "d33e7b4b26cc98d8aa01f3a72ff168a7e7b4d9eb7b0ba532c71f396cfe6363dd"
+hash = "3531cf9e171d10263c6424f4f0e88b8412e0e9e2a3c724ae8e13de093c5e6bd2"
 metafile = true
 
 [[files]]

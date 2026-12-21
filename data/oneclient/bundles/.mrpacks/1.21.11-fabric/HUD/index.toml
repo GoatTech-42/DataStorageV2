@@ -26,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/evergreenhud.pw.toml"
-hash = "ccd6b03aba6fac86ebd95b1fd77be05c4ea9f8974d0bb1fe3b911c13daea4925"
+hash = "03b11dc6c137ef26e6c85c5e4837e6c7e64a200d254ec7b9d3c0d7397b1d3ee0"
 metafile = true
 
 [[files]]
@@ -61,7 +61,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "5e0f338c9b1075e5b9bc5c7fca6b4b1c3daf1e0d28f14c4d73fe9c2c2d9946d8"
+hash = "00f09732e6753d4473dd91321c4c770064163d3723067e26a256e03eab771b69"
 metafile = true
 
 [[files]]
