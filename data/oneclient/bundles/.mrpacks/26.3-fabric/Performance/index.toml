@@ -121,7 +121,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "5347f558ddeb6ed175ce996b2bf1cf308d16bc56d85348f1ace4dd9ee1d8b164"
+hash = "7890468fe4532f5b03c7aa4c1cf12330d480f735a35e694cead495ee9f1b24cb"
 metafile = true
 
 [[files]]
@@ -151,7 +151,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "3531cf9e171d10263c6424f4f0e88b8412e0e9e2a3c724ae8e13de093c5e6bd2"
+hash = "a840e316c43cc09871ab773ea4cc20044e6e1432ed7144d7b66731f461973ec3"
 metafile = true
 
 [[files]]
