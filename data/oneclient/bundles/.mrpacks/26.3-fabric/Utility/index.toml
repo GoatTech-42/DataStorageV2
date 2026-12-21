@@ -6,7 +6,7 @@ hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
 file = "mods/animations.pw.toml"
-hash = "938e8653ad71502267f45264c23279c4be64d0e975a58512a0adc2156a4d7ae9"
+hash = "2494c208724c9e75c388ba23589c04db49f158b55acefb4b55b7819dee134c26"
 metafile = true
 
 [[files]]
@@ -86,7 +86,7 @@ metafile = true
 
 [[files]]
 file = "mods/irenehotwire.pw.toml"
-hash = "335aeda95be0f64800cb35b2c425f3fa11f7cfca84a00fadb7abbeb05a2c7269"
+hash = "a69d4168fb6795098c7078ef2a080885a7e414b9c8ab49a5d1eab7262a50587d"
 metafile = true
 
 [[files]]

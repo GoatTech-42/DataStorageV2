@@ -6,7 +6,7 @@ hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
 
 [[files]]
 file = "mods/animations.pw.toml"
-hash = "3edc4d851b311744301f272fc77ec3f991382daddd9cca303e221ace5d4b8d21"
+hash = "43ca282d3d533ce30bb13af46cfbbaef449aabb0a5b7660ef344be27b7920406"
 metafile = true
 
 [[files]]
