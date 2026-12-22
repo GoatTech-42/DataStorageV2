@@ -116,7 +116,7 @@ metafile = true
 
 [[files]]
 file = "mods/hychatter.pw.toml"
-hash = "2645aa9805f6c0a4ef369e1833584a1f2f56e0f2f1806a3c3b6442e12090a778"
+hash = "725b2e32caf22719ff373aed0c97a159a36c0253d9d842277d53480e4bbe48b9"
 metafile = true
 
 [[files]]
