@@ -51,7 +51,7 @@ metafile = true
 
 [[files]]
 file = "mods/chattweaks.pw.toml"
-hash = "fa590b128488d8120a882d1c16f04d4635e6738f4c6ddc11cf8f2b83848ae9d6"
+hash = "14cb65e6079aca08b7c43ca76104ef145f8d6861c12c679bb4036634301bc742"
 metafile = true
 
 [[files]]
@@ -251,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "51719c84bc0cfb3f1e34cba5372178aa0ab08ea77bf5e4c9e5b96aa696249223"
+hash = "ca83479c4446a211e459d4830635da597f336928c7da001c599e7164b1e489ab"
 metafile = true
 
 [[files]]
