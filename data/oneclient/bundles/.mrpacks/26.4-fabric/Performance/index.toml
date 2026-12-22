@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "863f71b7c1472583569b8743dd6d4d0f95a98708a56d91c55d6c2f6130c1b0a2"
+hash = "af84d2b6b5d623b8cd1994a5e5f3b0874acb5758252446c524240fe67434f265"
 metafile = true
 
 [[files]]
