@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-screens.pw.toml"
-hash = "72909e8912f7d9eed46c756b4cac96344470a5f4ea598b1928c82be27d358630"
+hash = "1d2612c3d49deab5b7451590f888f8659b288c4c6e3ec9858614030ef0676da8"
 metafile = true
 
 [[files]]
@@ -256,7 +256,7 @@ metafile = true
 
 [[files]]
 file = "mods/secureskins.pw.toml"
-hash = "033a849dfe2bf5700668a1bf9c3c6077919f8d69b68c11fb35da717d40d14b18"
+hash = "9de01e7f9f336ccba2e5cdaf1566e54faba3ccc3fd872184156f6dce42c5bb56"
 metafile = true
 
 [[files]]
