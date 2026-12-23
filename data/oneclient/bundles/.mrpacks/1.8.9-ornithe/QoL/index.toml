@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/favorita.pw.toml"
-hash = "6446d30986038416f62c1f8e53a41632bac17bfd0d0bd207812ac9a687f5a004"
+hash = "2cb257bfe8cd03c5285c7c01d707086bcdff52f9e126444f4d6e393ba602c733"
 metafile = true
 
 [[files]]
@@ -121,7 +121,7 @@ metafile = true
 
 [[files]]
 file = "mods/hyinfo.pw.toml"
-hash = "abd02b368c873678ff1e29d5db95fe603b440df52732c83047c867c345c03429"
+hash = "6b8ec754563ec43be7359af334cf489f2876a2a0766268338baa64448a2640f2"
 metafile = true
 
 [[files]]
@@ -236,7 +236,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "fb45f02796ffddb4025b852dbeab7408d6e56e79f1da21e4cc30c376ff8ef3ac"
+hash = "38b951b42ec6ea8c97f1a28c997b7da563681cf5892613906c814060bb229aff"
 metafile = true
 
 [[files]]

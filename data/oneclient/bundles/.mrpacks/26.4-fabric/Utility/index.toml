@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "70d5b1f2bd579a8b7fb37a45eba06e47cc8e39c044be4e53d8b2dc3d54d77750"
+hash = "7eb0e0fc16188aaeba038985d7c74b02b4e0fbf0a44bc87610f44ee906883dac"
 metafile = true
 
 [[files]]
@@ -156,7 +156,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "14bb5bb4b05d3237391637b3a3b827d8cd9420a62dab97cf76c09e5b21482b02"
+hash = "382e6300d79bc92a6dc3409a8b5ed92c42d50f1c579d86dd98eef2b4f0c8edda"
 metafile = true
 
 [[files]]

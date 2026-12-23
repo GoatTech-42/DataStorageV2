@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "b60cb3757d4ffb87f95a4180fe2971959ea6633c39761c7befe5aaccc5612435"
+hash = "54464bda7c38c6c7e09aacd57e95d7c968411cdba7d52ef48fdee47b18904044"
 metafile = true
 
 [[files]]

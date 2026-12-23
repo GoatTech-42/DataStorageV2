@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillahud.pw.toml"
-hash = "6c3659667eb37747e5770f9bd376020b5fe9cb4ae03c249e6c702649f8395cc0"
+hash = "5373147ee2e1d953cb60ce881e1296a420ec85787bca9eb8a23d3d129328f18b"
 metafile = true
 
 [[files]]
