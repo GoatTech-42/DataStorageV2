@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/chattweaks.pw.toml"
-hash = "b971bfe957d3cf27b793f48c0f3c16108edf9bbdd4aba5f3e386d2eb480e4f55"
+hash = "270ba6011e1e493f38f2acf6128e07cceb5f7eb48c58ad1fb418d04680f67cb3"
 metafile = true
 
 [[files]]
@@ -51,7 +51,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorsaturation.pw.toml"
-hash = "81a108328dc9d57c695322010246ab056687cd3befa99d5a8a409eac13f5b811"
+hash = "b5fae4319a3de1f7ef279419dbd78214fdfa6cd4c51d4cd9db4bf6cfae020330"
 metafile = true
 
 [[files]]
@@ -71,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "mods/crosshair.pw.toml"
-hash = "45feffa9b5215b378e7a622184173fbbfaa9a2990595c7c0b0d8a19a77da879f"
+hash = "a7107c1e03a02a2e9cfb36af85b235b75a38251e3c7d93a473fa295d568e4226"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/damagetint.pw.toml"
-hash = "0c9fb52df06f8ca8ecc55ef04e4d6c171012666ab96602674e71311969e6ff75"
+hash = "112dda8668f2acf3fe49ef1dae0ed9d024086a94a6d5461432950c70f7e6b100"
 metafile = true
 
 [[files]]
@@ -271,7 +271,7 @@ metafile = true
 
 [[files]]
 file = "mods/polynametag.pw.toml"
-hash = "600be508bd4459b3db7c2d1e6869a2097f617b4c365a16dca83d8591255ad1cc"
+hash = "1c107498cec69644b390567af55bacbb01982135422243ac6e26147af16aa4ed"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytime.pw.toml"
-hash = "236a3342c515ab1a3d632c3e2b60c010694121fabe352b882f3e312e45b2d4e3"
+hash = "bc191d116c163d853fa20d84b373b496b8c6dd56a6983d83fd48e7da533b576c"
 metafile = true
 
 [[files]]
@@ -306,7 +306,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "184de435e0de75c94243b2549bcbdf78f5d5e32dba18c44488e7f24a2a72c592"
+hash = "a92ee65a9bc4a32ba12ef3e57ff2a89ff8a6c128b69d7a3b5ee65cbd65e40f63"
 metafile = true
 
 [[files]]

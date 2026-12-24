@@ -6,7 +6,7 @@ hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
 
 [[files]]
 file = "mods/behindyou.pw.toml"
-hash = "b36b4aaf09433a79f1c9aaa8a5bda3a3343b4fae3bd2335478faf3d0fa361fed"
+hash = "9c5e93abc8b2772f9248999c04b62c1ac2cc0ebbb87f22147e198d3b4cd04681"
 metafile = true
 
 [[files]]
@@ -61,7 +61,7 @@ metafile = true
 
 [[files]]
 file = "mods/polysprint.pw.toml"
-hash = "f9349271819c487d7cadd19b213daeab9c95bd68ac752c3c87d73d0a125ac588"
+hash = "187b89e3079461830ab5a5f3ce17ff92d1120b67ca1fdf1fc9ae05e698e819e7"
 metafile = true
 
 [[files]]
@@ -76,7 +76,7 @@ metafile = true
 
 [[files]]
 file = "mods/soundtweaks.pw.toml"
-hash = "61c5470b5ec9054f0f23ef03396cedff181f0e035e916d2e807d8835238eb445"
+hash = "84b8f8578ee10f805170c72e69924636802e880843f2f5dafdd9cec1bbc044f0"
 metafile = true
 
 [[files]]
