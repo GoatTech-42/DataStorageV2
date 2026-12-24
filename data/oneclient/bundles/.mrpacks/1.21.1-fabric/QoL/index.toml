@@ -271,7 +271,7 @@ metafile = true
 
 [[files]]
 file = "mods/polynametag.pw.toml"
-hash = "f85599508621e42da0e829c677a354e09b11279534c3c5d3896bce7d242d0fca"
+hash = "600be508bd4459b3db7c2d1e6869a2097f617b4c365a16dca83d8591255ad1cc"
 metafile = true
 
 [[files]]
