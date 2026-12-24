@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/autotext.pw.toml"
-hash = "09708758acef4d8eb58ed993781927aa666fc0dc57dfe2e5f2da5e6535bffdab"
+hash = "30cfa8865b0dae0e904712110d2ead611cc6acbbf37795bd08f48a4ed92092ab"
 metafile = true
 
 [[files]]
@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterhurtcam.pw.toml"
-hash = "01cc80b6cee5b128983588546cbe2c741dc1592f3a88a4f2e89af9c8d77cd98f"
+hash = "32ed885d7ac4154d789c5908481f8660595dcae9b09413f35b38e288070ee1ea"
 metafile = true
 
 [[files]]
@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/chatting.pw.toml"
-hash = "3f45bfec6551d1c00a78ffc56db5cd0b63403273f202614d5d602ab5f5c32b0d"
+hash = "0b259004e8ecf87a5fab97ee8d120fa4f3e2db207830c73ddd8b5b9bb4cfd79d"
 metafile = true
 
 [[files]]
@@ -86,7 +86,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgecompat.pw.toml"
-hash = "f2a7525af0118a6091db60b69ef42bf80f5323a9452e1b745902da2d68b495e6"
+hash = "1f09b1bff0c309d2ebafb2553f2b8bc7e4e122a3c4205b440be8ea7c987b21bd"
 metafile = true
 
 [[files]]
@@ -136,12 +136,12 @@ metafile = true
 
 [[files]]
 file = "mods/legacyskinlayers.pw.toml"
-hash = "6744da6d06a6a0f0a9ddada6fd740d8c30a399743f80c13d4802f1d394e9f7a4"
+hash = "8d0f1cec7ba37c30f0e5488755156acb56c277f2252a440cacc8c7c40f6140bc"
 metafile = true
 
 [[files]]
 file = "mods/legacywaveycapes.pw.toml"
-hash = "846b685ceb0355fa67ffe87b63b1f7d48dd962d2b51f9d214daacaa704b68fc8"
+hash = "68ddf31923a5b312e58b84f33350e832cdc65b1c62c69857af4224100438e6fd"
 metafile = true
 
 [[files]]

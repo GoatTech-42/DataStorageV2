@@ -76,7 +76,7 @@ metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "8c1042a6358f6a40375a36fd539987e6b0ba48633f826910cfdb45876f09ace3"
+hash = "bb24949f1d0113d284ac99da8688ab041b2c6cd381f087f5a78c1e4d5748f5af"
 metafile = true
 
 [[files]]

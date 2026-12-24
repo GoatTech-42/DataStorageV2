@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/autotext.pw.toml"
-hash = "2f1f1c7adec5299a141bd9bfe0f79b7fcffd10ee38f9c8b0b68e363dd7a4167b"
+hash = "2d0dd3a181d4ec10ba214a1447a455dce119a2fe3e7c2bd66055002d510090e6"
 metafile = true
 
 [[files]]
@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/chatting.pw.toml"
-hash = "30b7d950da672fdb096ad81c2dada2bbc996e03d0cc5d4721fc89344cf678467"
+hash = "2c62bd4b4ee9cf14c0de180124b9ec3e764b430c18cd48563706e68e0e33fb4f"
 metafile = true
 
 [[files]]
