@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/favorita.pw.toml"
-hash = "61277fcd94f7a6b9025db77d5d51c8344bd6528bc511504434c0b564fa78121c"
+hash = "0d8bd849474b569fcc3798e92b59191ef9de34f92ac07051a9eadbc43844747b"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "cb6297b5097baac4b8af150afd6001047db066d9832c60d576651daf44243c28"
+hash = "550db28c4951bce08d2912aceb97e9bc93564c1b93ad8b668f34f766493358f8"
 metafile = true
 
 [[files]]

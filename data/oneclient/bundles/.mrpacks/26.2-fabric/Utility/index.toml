@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "6bb43c0e867904f82fa586ae6e64f0cb447dbcde58da1489ef5b1c8f1e1fb958"
+hash = "599368ab99d02f2c3e416a423612967472bfc11dcf997e04819141e407ca360c"
 metafile = true
 
 [[files]]
@@ -96,7 +96,7 @@ metafile = true
 
 [[files]]
 file = "mods/irenehotwire.pw.toml"
-hash = "59382574c9c13f33226e110553d373902548104360dbffabfcace742aad099bb"
+hash = "28a09c2775e2b476bc4eb3b271afd93387e4a0bac09e882072f69cfea0b51918"
 metafile = true
 
 [[files]]
