@@ -31,12 +31,12 @@ metafile = true
 
 [[files]]
 file = "mods/chatting.pw.toml"
-hash = "9905112590dacff2d1cb273e650d09a4598269fb5b2103689c7093bb597c6ac6"
+hash = "722d73710a50c11f0546547d61223066e5a013a00599fffdb1c9c916a84ab618"
 metafile = true
 
 [[files]]
 file = "mods/chattweaks.pw.toml"
-hash = "3ff0e865276aff5261f9ac9dcb2d8481675872cde9d326f1abc3d68b376c20ce"
+hash = "84b145a72464a4122c892521ec85864cd2fac02ea860e94f9efd55b67a3dab7d"
 metafile = true
 
 [[files]]
