@@ -26,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/evergreenhud.pw.toml"
-hash = "75964652077ec75f64fb222f4d0402e9abbdfed8463bc08b52138032d89ac788"
+hash = "2e4bb9cc2bc3a98174e843bdccaa25efb3ac76bd7cc79834c850b343ca077f40"
 metafile = true
 
 [[files]]
