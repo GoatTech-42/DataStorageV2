@@ -376,7 +376,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "7f299a54326cb413b9e0d13167c05d278b7722ff92e9b6e0bd6760171d90a422"
+hash = "b69e0cc3d15b4a8d8266c759e6b3f9ac2d2406bee5ae08fad3c13ddf2f924b2c"
 metafile = true
 
 [[files]]
