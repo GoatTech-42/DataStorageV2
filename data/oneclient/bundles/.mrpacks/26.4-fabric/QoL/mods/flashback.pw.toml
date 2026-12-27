@@ -2,16 +2,16 @@ id = "4das1Fjq"
 enabled = false
 hidden = false
 name = "Flashback"
-filename = "Flashback-0.50.0-for-MC26.4.jar"
+filename = "Flashback-0.50.1-for-MC26.4.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/4das1Fjq/versions/x7BfcoDE/Flashback-0.50.0-for-MC26.4.jar"
+url = "https://cdn.modrinth.com/data/4das1Fjq/versions/s8it21iN/Flashback-0.50.1-for-MC26.4.jar"
 hash-format = "sha512"
-hash = "d7fb63e52d631b323e70cb9374e52948f6967c1a50d1032fa63ca70f498ad1d18669e2b4224277d9f130adeb66e84d08200c286589bac26bea8f5c8931f81701"
+hash = "7bd288eb81f39dd2cbcb67e80ac9f0eee0d0b70537881d4c3817b004bd80b21a34deb853a5c72302619dab2de080463da73646842fad161c32460d0cbe47498c"
 
 [update]
 [update.modrinth]
 mod-id = "4das1Fjq"
-version = "x7BfcoDE"
+version = "s8it21iN"

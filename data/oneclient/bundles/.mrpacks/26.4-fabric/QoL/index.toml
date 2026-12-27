@@ -116,7 +116,7 @@ metafile = true
 
 [[files]]
 file = "mods/flashback.pw.toml"
-hash = "1ed524a206c4c60aee473c051380913dd6d1cd3040c802296e7aa6e8bdb4c81b"
+hash = "cee3e54654ee3a7ebbd9769d823d1d139422e16db2ae1dd1b162223021003541"
 metafile = true
 
 [[files]]
