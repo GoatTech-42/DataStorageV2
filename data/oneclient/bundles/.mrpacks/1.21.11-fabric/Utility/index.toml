@@ -91,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/irenehotwire.pw.toml"
-hash = "e270eb7709bcd1362323abd4897b6af8f92e33624e04a0f655ceac09cfca54e9"
+hash = "9f3a98d9f6c086b28050a1534053741d07696fb8c034c6f62699c7af4778704c"
 metafile = true
 
 [[files]]
@@ -141,7 +141,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "deffe3972fabacbf08fea00ee8cb7a90ecf784aee2bd1586266df031524549cc"
+hash = "3ee320e60aa82f40ea8ea94887da823912a777ba211838338f1ccb23a7d6067f"
 metafile = true
 
 [[files]]
