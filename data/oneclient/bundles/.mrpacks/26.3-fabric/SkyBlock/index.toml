@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/iconographic.pw.toml"
-hash = "45632ab17db65592e43b7af1e7ef4a1c4ec71bc63d81003a9f185b48ec027cd6"
+hash = "0e171fc9c6b307f4fe5ce7527f417c2a3426ab10136aadcc5560d8b4b527e550"
 metafile = true
 
 [[files]]
@@ -61,7 +61,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyblock-item-list.pw.toml"
-hash = "51eefadfa04f2c149dcfe71b5e8857ba3a82aa9181eedc786a33aba4bd446108"
+hash = "3bc78940377b8e834758fdbdebffe859818c4a721943fe74340222675655800c"
 metafile = true
 
 [[files]]
