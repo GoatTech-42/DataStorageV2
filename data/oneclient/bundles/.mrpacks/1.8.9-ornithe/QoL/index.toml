@@ -86,7 +86,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgecompat.pw.toml"
-hash = "1f09b1bff0c309d2ebafb2553f2b8bc7e4e122a3c4205b440be8ea7c987b21bd"
+hash = "cc60313483a78ccc6cd5f74bfd4a5fe006822f95a77666cf23914f8895fc99a2"
 metafile = true
 
 [[files]]
@@ -121,7 +121,7 @@ metafile = true
 
 [[files]]
 file = "mods/hyinfo.pw.toml"
-hash = "6b8ec754563ec43be7359af334cf489f2876a2a0766268338baa64448a2640f2"
+hash = "0bfc367ef3f4fe9131a5c9553e228fe3b7beab6d1969af4162385385a34a8db2"
 metafile = true
 
 [[files]]
