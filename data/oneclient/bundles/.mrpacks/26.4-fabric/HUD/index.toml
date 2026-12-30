@@ -11,12 +11,12 @@ metafile = true
 
 [[files]]
 file = "mods/detail-armor-bar-reconstructed.pw.toml"
-hash = "6a6e1a9708d565276328568de77f170a70ab8b445850c4097e473c872c7acfdc"
+hash = "43d55635f61454e0d0c9db3602302e8cf17123b14989185fe75c6d73252b2e77"
 metafile = true
 
 [[files]]
 file = "mods/eclipseui.pw.toml"
-hash = "179aab741e72413ed90a508698ab9715f8704baf66695cbcacebefd2c335d60e"
+hash = "00e7c81673c8d92aa64a2bcd56d4f47fa1d5f25eca08ac3a7df6985492f65744"
 metafile = true
 
 [[files]]
