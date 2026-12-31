@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/blur-plus.pw.toml"
-hash = "d96164d255e9faad024ef82531b06514c5e6155c03061d16e85847310790ff62"
+hash = "b8d68ebc921184cf1f03679d37e5e0e902cc3eca2287f7d146ee3b3a5e22dad1"
 metafile = true
 
 [[files]]
@@ -251,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "1625950d5bde80c8b86fa79388ffc7a8722f341a213de818058afb90849fb8f2"
+hash = "6fd2f5b4fc0564c671cefb24d0bbfda08141d959b63f9bd9e27553eac82523f7"
 metafile = true
 
 [[files]]
