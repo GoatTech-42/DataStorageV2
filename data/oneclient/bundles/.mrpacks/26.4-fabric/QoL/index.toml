@@ -266,7 +266,7 @@ metafile = true
 
 [[files]]
 file = "mods/shield-statuses.pw.toml"
-hash = "10d091b31bb81dd59b95cfc8303dc9cf18749214a34f42f46fe507ba0dbddff0"
+hash = "8cdeef7f1190febf2ea22f0c1ffb69ce153d21358cb037063040e4b8f1e7c45e"
 metafile = true
 
 [[files]]
@@ -306,7 +306,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "dcb517a9267ed70b2df24951a79d187f4959a19a685196dbe2aa1f78ca8175e2"
+hash = "d55d1953fb1e97d44bc86e7d606db92afdb5e28363d8ffc9c829e93326e3cbb0"
 metafile = true
 
 [[files]]
