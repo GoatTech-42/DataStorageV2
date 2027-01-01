@@ -391,7 +391,7 @@ metafile = true
 
 [[files]]
 file = "mods/wwaypoints.pw.toml"
-hash = "0a083b410d043774b6499eae51eaf04f915a66e77ae877c9e5072d8ee82d3844"
+hash = "bcb13fd4d1ea22e5a356e4f6f6cd9e636130950543ab9396973dc7a39717a76c"
 metafile = true
 
 [[files]]
