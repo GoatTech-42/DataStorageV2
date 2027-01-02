@@ -121,7 +121,7 @@ metafile = true
 
 [[files]]
 file = "mods/hyinfo.pw.toml"
-hash = "0bfc367ef3f4fe9131a5c9553e228fe3b7beab6d1969af4162385385a34a8db2"
+hash = "da51430b700bc3861a67343afa867e994cecdbbfbd73a581b5331f43a49cb5f5"
 metafile = true
 
 [[files]]

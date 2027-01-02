@@ -2,15 +2,15 @@ id = "4dNGXeZO"
 enabled = true
 hidden = false
 name = "HyInfo"
-filename = "HyInfo-3.5.0-1.8.9_ornithe.jar"
+filename = "HyInfo-3.6.0-1.8.9_ornithe.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4dNGXeZO/versions/GQT2iTyQ/HyInfo-3.5.0-1.8.9_ornithe.jar"
+url = "https://cdn.modrinth.com/data/4dNGXeZO/versions/JE4ez5g5/HyInfo-3.6.0-1.8.9_ornithe.jar"
 hash-format = "sha512"
-hash = "d217a48c51a322a7ca1736ed7a4a13ae3f823e26c4772df20db9cbce7a94e527e38730db0c16c9bb5e8584f2626fd507a68f644f0cc6784091e728854dab8701"
+hash = "d03f3afbf9df7a53e5ef6b4ad2b7efd00bd54955a8bd651d136fe37171236f6c0aecb5348eb1ceda42b59fd1d184eb45aa598739efd4dcfdef1d66fe05e02bc7"
 
 [update]
 [update.modrinth]
 mod-id = "4dNGXeZO"
-version = "GQT2iTyQ"
+version = "JE4ez5g5"

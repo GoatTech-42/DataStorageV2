@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-screens.pw.toml"
-hash = "8f7cf3646acae98e8fe22c4e0cb6a69f074443344f3d5146eb83d6dba48c6f82"
+hash = "5d729e379023b131609d0ba32314a2bf0b8a1ab96800934547fa467fd9cf038d"
 metafile = true
 
 [[files]]
